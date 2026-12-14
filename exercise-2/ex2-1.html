@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>สูตรคูณ โดย 691310325</title>
+</head>
+<body>
+	<!-- ส่วนรับข้อมูลจากผู้ใช้ -->
+    <h1>คำนวณสูตรคูณ โดย 691310325 </h1>
+    <p>พิมพ์กรอบแม่สูตรคูณที่ต้องการ</p>
+    <input type="number" id="numInput">
+    <button onclick="showTable()">แสดงผล</button>
+    
+    <!-- ส่วนแสดงผลข้อมูลให้ผู้ใช้เห็น -->
+    <div id="result"></div>
+
+    <script>
+    	//ภาษา JavaScript
+    	function showTable(){
+            let num = document.getElementById('numInput').value; 
+            //Value ใช้กับตัวเลขที่มีการคำนวณ (คือ + - * /)
+            let resultBox = document.getElementById('result');
+    		
+    		if (num === "" || num <= 0) {
+    			resultBox.innerHTML = "กรุณากรอกตัวเลขที่มากกว่า 0";
+    			return;
+    			}//end if
+
+    			let output = ""; //แผ่นกระดาษเปล่า ชื่อ output ชื่อเอาไว้อ้างอิง
+
+    			for (let i = 325; i >= 1; i--){
+    				let ans = num * i;
+    				output = output + num + "x" + i + "=" + ans + "<br>";
+    				//                 9     x    1    =    9
+    				}//end for
+
+    				resultBox.innerHTML = output;
+
+    		}//end function
+    </script>
+
+</body>
+</html>
+<!-- ทั้งหมดคือ ภาษา HTML ที่ที JavaScript แทรกอยู่ -->
