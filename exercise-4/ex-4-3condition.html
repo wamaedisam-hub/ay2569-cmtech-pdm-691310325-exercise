@@ -3,7 +3,7 @@
 <body>
 
 <h2>Greeting</h2>
-<p id=" demoConditions "></p>
+<p id="demoConditions"></p>
 
 <script>
 let hour = 19;
@@ -18,9 +18,9 @@ if ( hour < 12) {
 	greeting = "good evening";
 }
 
-let dayType = isWeekend ? "Weekend";
+let dayType = isWeekend ? "Weekend" : "Workday";
 
 document.getElementById
-     (" demoConditions ").innerHTML = greeting+ " _ " + dayType;
+     ("demoConditions").innerHTML = greeting+ "-" + dayType;
 </script>
 </body></html>
